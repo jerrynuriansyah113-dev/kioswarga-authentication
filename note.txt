@@ -1,0 +1,6 @@
+Pastikan field di ERD sama persis dengan field di SQL:
+Nama field
+Tipe data
+Constraint (PK, FK, UNIQUE, ENUM)
+Hubungkan relasi di ERD dengan label 1:N.
+Untuk fase berikutnya (Cashier, role lain), bisa tambahkan field role di users tanpa merusak struktur.
